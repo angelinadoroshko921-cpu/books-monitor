@@ -1,0 +1,8 @@
+requests
+beautifulsoup4
+pandas
+matplotlib
+click
+python-dotenv
+pytest
+pytest-cov

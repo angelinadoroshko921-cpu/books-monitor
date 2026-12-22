@@ -1,0 +1,10 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --cov=. --cov-report=term-missing --cov-fail-under=70"
+
+[tool.coverage.run]
+branch = false
+omit = [
+    "tests/*",
+    "cli.py",
+]
